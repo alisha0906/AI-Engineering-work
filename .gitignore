@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+vector_db/
+chroma_db/
+data/
+datasets/
+*.mp3
+*.wav
+*.zip
