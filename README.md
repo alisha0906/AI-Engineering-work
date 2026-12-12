@@ -86,16 +86,6 @@ llm-learning-portfolio/
     └── 03_meeting_minutes_generation.ipynb
 ```
 
-## What I learned
-
-- How chunk size and overlap affect document preparation for retrieval.
-- How embedding models map text into vectors and how a vector store supports similarity search.
-- How to connect retrieval with an LLM to form a basic RAG question-answering flow.
-- Why retrieval quality and answer quality should be evaluated separately.
-- How tokenizers, chat templates, causal language models, and streamed generation fit together.
-- How 4-bit NF4 quantization can reduce model memory requirements.
-- How speech transcription can be combined with an LLM to produce structured meeting notes.
-
 ## Notes
 
 This repository is a learning portfolio. The notebooks contain experiments and may need environment-specific adjustments before execution. The RAG evaluation code is an initial scaffold and should not be described as production-grade evaluation. No claim of production deployment or measured business impact is made here.
